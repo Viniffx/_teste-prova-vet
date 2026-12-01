@@ -1,0 +1,131 @@
+{
+  "usuarios": [
+    {
+      "id": 1,
+      "nome": "Ana Silva",
+      "email": "ana@clinica.com",
+      "senha": "a407910b7d32575518cf92d56d61edb5:17d6315608274f43afdbe65634cd303f3ffa949990e8f6cb9812b73dce37d12473bcb2d5da8c1d6e7e06f8b69964e16d7ce6053c14e9920a655a544ade9cfd6d"
+    },
+    {
+      "id": 2,
+      "nome": "Carlos Souza",
+      "email": "carlos@clinica.com",
+      "senha": "1bb05ec6e73dcd65eabad7c5ee3664af:7104d0711a942ab61ece9e6eb34fe2b76a62265414714455c6aebd0400163703816485940727e60ebbfffc39859b104ecb431589aa9b2c9dd868a290402380e2"
+    },
+    {
+      "id": 3,
+      "nome": "Marina Lima",
+      "email": "marina@clinica.com",
+      "senha": "03af6f3641fda07438533083be878d26:bac75fc30d08e49c3f4d4141dbe4c743177fa14096b08d266a4c202580fa79d8b40919e5057a9be1632e8c2e9c4f32e352428520c283fadbfbe152839d6b8c8d"
+    }
+  ],
+  "tutores": [
+    {
+      "id": 1,
+      "nome": "João Pereira",
+      "cpf": "enc:gcm:71eb9163d1cf161c78565dda:0a442e3cc3efec847b7cd71c08222350:aaab4eb82f9b68f6909448",
+      "telefone": "(11) 98888-1001",
+      "email": "joao@email.com"
+    },
+    {
+      "id": 2,
+      "nome": "Maria Oliveira",
+      "cpf": "enc:gcm:3a272d6a8b70f93bd39f9f3c:b7ca7672807a6042d4d0dbbcfb39f559:92637716d67c04e7091dcd",
+      "telefone": "(11) 98888-1002",
+      "email": "maria@email.com"
+    },
+    {
+      "id": 3,
+      "nome": "Pedro Santos",
+      "cpf": "enc:gcm:d08af22c7992c89c1db4d8b1:fda91b9a68ce52ac269eae822db69cdb:1f25c530603812218b069c",
+      "telefone": "(11) 98888-1003",
+      "email": "pedro@email.com"
+    }
+  ],
+  "pets": [
+    {
+      "id": 1,
+      "nome": "Thor",
+      "especie": "Cão",
+      "raca": "Golden Retriever",
+      "idade": 5,
+      "tutor_id": 1
+    },
+    {
+      "id": 2,
+      "nome": "Luna",
+      "especie": "Gato",
+      "raca": "Siamês",
+      "idade": 3,
+      "tutor_id": 2
+    },
+    {
+      "id": 3,
+      "nome": "Mel",
+      "especie": "Cão",
+      "raca": "Poodle",
+      "idade": 7,
+      "tutor_id": 3
+    },
+    {
+      "id": 4,
+      "nome": "pink",
+      "especie": "Cão",
+      "raca": "sdr",
+      "idade": 14,
+      "tutor_id": 1
+    }
+  ],
+  "agendamentos": [
+    {
+      "id": 1,
+      "pet_id": 1,
+      "tutor_id": 1,
+      "data": "2026-12-03",
+      "hora": "09:00",
+      "tipo": "Consulta",
+      "status": "Agendado"
+    },
+    {
+      "id": 2,
+      "pet_id": 2,
+      "tutor_id": 2,
+      "data": "2026-12-03",
+      "hora": "10:30",
+      "tipo": "Vacinação",
+      "status": "Agendado"
+    },
+    {
+      "id": 3,
+      "pet_id": 3,
+      "tutor_id": 3,
+      "data": "2026-12-05",
+      "hora": "14:00",
+      "tipo": "Retorno",
+      "status": "Confirmado"
+    },
+    {
+      "id": 4,
+      "pet_id": 4,
+      "tutor_id": 1,
+      "data": "2026-12-09",
+      "hora": "09:00",
+      "tipo": "Consulta",
+      "status": "Agendado"
+    }
+  ],
+  "sessions": {
+    "1590d80207d18d32afc1cb678e052f12864cfe7bb990db31": {
+      "userId": 1,
+      "expiresAt": 1796166731543
+    },
+    "9c6f43a947b4ffa66da6c0e7881846fdeefbd5cf3dcd9d75": {
+      "userId": 1,
+      "expiresAt": 1796167582190
+    },
+    "f78198d90643e4b4ef58026d7eb51ba188b9ad66d22a9e57": {
+      "userId": 1,
+      "expiresAt": 1796167998772
+    }
+  }
+}
